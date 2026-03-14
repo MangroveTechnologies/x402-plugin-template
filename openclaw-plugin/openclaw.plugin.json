@@ -1,0 +1,17 @@
+{
+  "name": "x402-plugin",
+  "version": "0.1.0",
+  "description": "x402 MCP server plugin template",
+  "tools": [
+    {
+      "name": "example_free_tool",
+      "description": "Example free tool -- replace with your tool",
+      "parameters": { "query": {"type": "string"} }
+    },
+    {
+      "name": "example_paid_tool",
+      "description": "Example paid tool ($0.05 USDC) -- replace with your tool",
+      "parameters": { "query": {"type": "string"}, "payment": {"type": "string", "description": "x402 payment signature"} }
+    }
+  ]
+}

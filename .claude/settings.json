@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "x402-server": {
+      "type": "streamableHttp",
+      "url": "http://localhost:8080/mcp"
+    }
+  }
+}

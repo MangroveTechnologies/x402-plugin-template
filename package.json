@@ -1,0 +1,7 @@
+{
+  "name": "x402-plugin-template",
+  "version": "0.1.0",
+  "description": "Template for building Claude Code + OpenClaw plugins that consume x402 MCP servers",
+  "private": true,
+  "license": "MIT"
+}
